@@ -1,0 +1,3 @@
+pair_record_id,sign_a,sign_b,source_id,score_value,score_max,source_url,access_date,availability
+H-001,白羊座,金牛座,horoscope_com,4,10,https://www.horoscope.com/love/compatibility/aries-taurus,2026-12-02,present
+H-002,金牛座,金牛座,horoscope_com,8,10,https://www.horoscope.com/love/compatibility/taurus-taurus,2026-12-02,present
