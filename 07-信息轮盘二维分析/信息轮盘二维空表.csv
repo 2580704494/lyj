@@ -1,0 +1,7 @@
+﻿case_id,title,version,scope,audience,reader_task,primary_logic,axis_id,left_term,left_evidence,left_strength_human_1_5,right_term,right_evidence,right_strength_human_1_5,fit_to_task_and_risk,revision_or_test,evidence_status,reviewer,review_date
+,,,,,,,W1,抽象,,,具象,,,,,待核,,
+,,,,,,,W2,功能,,,装饰,,,,,待核,,
+,,,,,,,W3,致密,,,疏朗,,,,,待核,,
+,,,,,,,W4,多维,,,单维,,,,,待核,,
+,,,,,,,W5,原创,,,熟悉,,,,,待核,,
+,,,,,,,W6,新颖,,,冗余,,,,,待核,,
