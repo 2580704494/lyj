@@ -26,6 +26,39 @@ class RepositoryHandoffTests(unittest.TestCase):
     def merge(self):
         return repo_adapter.merge(self.handoff, self.bundle, self.repo)
 
+    def test_narrative_and_encoding_modules_are_accepted(self):
+        for module_id, path in (
+            ('08', '08-视觉编码与设计系统/README.md'),
+            ('09', '09-视觉叙事与隐喻架构/README.md'),
+        ):
+            source = self.repo / path
+            source.parent.mkdir(parents=True, exist_ok=True)
+            source.write_text('Synthetic source for unit test', encoding='utf-8')
+            self.handoff['modules'].append({
+                'id': module_id, 'source': path, 'reason': 'test handoff'
+            })
+            item = copy.deepcopy(self.handoff['constraints'][0])
+            item['id'] = 'TREPO' + module_id
+            item['module'] = module_id
+            item['source'] = path
+            item['conflicts_with'] = []
+            self.handoff['constraints'].append(item)
+        result, trace = self.merge()
+        ids = {item['id'] for item in result['task']['requirements']}
+        self.assertTrue({'TREPO08', 'TREPO09'} <= ids)
+        self.assertTrue({'08', '09'} <= {item['id'] for item in trace['modules']})
+
+    def test_encoding_module_rejects_narrative_path(self):
+        path = self.repo / '09-视觉叙事与隐喻架构/README.md'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('Synthetic source', encoding='utf-8')
+        self.handoff['modules'].append({
+            'id': '08', 'source': '09-视觉叙事与隐喻架构/README.md',
+            'reason': 'invalid'
+        })
+        with self.assertRaisesRegex(ValueError, 'Invalid source path'):
+            self.merge()
+
     def test_profile_preserved_and_old_subject_removed(self):
         original = copy.deepcopy(self.bundle)
         result, trace = self.merge()

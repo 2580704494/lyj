@@ -1,0 +1,3 @@
+claim_id,question_id,claim_text,evidence_table,evidence_fields,denominator,scope,status,uncertainty
+CL01,Q01,近30天未用率是多少,逐支口红记录_空表.csv,used_last_30_days,状态已知的受访口红支数,待确定的样本,awaiting_data,尚未采集
+CL02,Q02,购买理由与使用理由有何差异,逐支理由_空表.csv,reason_kind+reason_code,待定义,待确定的样本,awaiting_data,使用理由表尚未建立

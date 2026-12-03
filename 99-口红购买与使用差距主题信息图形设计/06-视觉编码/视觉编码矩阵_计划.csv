@@ -1,0 +1,3 @@
+visual_id,claim_id,data_field,form,visual_channel,scale_rule,legend_rule,status
+V01,CL01,used_last_30_days,条形或等大单位图符,长度或图符个数,由有效分母计算,已用/未用/未知须分开,planned
+V02,CL02,buy_reason_code+use_reason_code,并列类别表,有序条长+类别标签,同一口径共尺度,购买与使用原因分别说明,blocked_pending_reason_data

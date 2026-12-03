@@ -1,0 +1,4 @@
+asset_id,visual_id,planned_filename,asset_type,status,depends_on
+A01,V01,usage_distribution.svg,定量图,planned,采集并清洗逐支记录
+A02,V02,buy_use_reasons.svg,并列比较图,blocked,先建立使用理由字段与分类规则
+A03,,final_infographic.pdf,成品,blocked,数据复核与读者测试
