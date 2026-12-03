@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="920" viewBox="0 0 950 920">
+<rect width="950" height="920" fill="#fffdf8"/>
+<text x="40" y="40" font-size="24" fill="#182f3b">State prison in-state phone rates (selected five states)</text>
+<text x="40" y="65" font-size="15" fill="#425562">15-minute calls, USD · PPI survey years (not annual observations)</text>
+<text x="40" y="121" font-size="19" fill="#182f3b">Alabama</text>
+<line x1="230" y1="203" x2="825" y2="203" stroke="#aab9be"/>
+<line x1="230" y1="107" x2="825" y2="107" stroke="#e2e7e8"/>
+<text x="194" y="112" font-size="12">8</text>
+<text x="194" y="207" font-size="12">0</text>
+<text x="214" y="222" font-size="12" fill="#384c57">2008</text>
+<circle cx="230" cy="125.60" r="4" fill="#137f79"/>
+<text x="216" y="116.60" font-size="12" fill="#182f3b">6.45</text>
+<text x="299" y="222" font-size="12" fill="#384c57">2013</text>
+<circle cx="315" cy="122.00" r="4" fill="#137f79"/>
+<text x="384" y="222" font-size="12" fill="#384c57">2014</text>
+<circle cx="400" cy="134.12" r="4" fill="#137f79"/>
+<text x="469" y="222" font-size="12" fill="#384c57">2015</text>
+<circle cx="485" cy="134.12" r="4" fill="#137f79"/>
+<text x="554" y="222" font-size="12" fill="#384c57">2016</text>
+<circle cx="570" cy="158.00" r="4" fill="#137f79"/>
+<text x="639" y="222" font-size="12" fill="#384c57">2017</text>
+<circle cx="655" cy="165.20" r="4" fill="#137f79"/>
+<text x="724" y="222" font-size="12" fill="#384c57">2018</text>
+<circle cx="740" cy="162.92" r="4" fill="#137f79"/>
+<text x="809" y="222" font-size="12" fill="#384c57">2021</text>
+<circle cx="825" cy="194.00" r="4" fill="#137f79"/>
+<text x="811" y="185.00" font-size="12" fill="#182f3b">0.75</text>
+<polyline points="230,125.60 315,122.00 400,134.12 485,134.12 570,158.00 655,165.20 740,162.92 825,194.00" fill="none" stroke="#137f79" stroke-width="3"/>
+<text x="40" y="283" font-size="19" fill="#182f3b">Alaska</text>
+<line x1="230" y1="365" x2="825" y2="365" stroke="#aab9be"/>
+<line x1="230" y1="269" x2="825" y2="269" stroke="#e2e7e8"/>
+<text x="194" y="274" font-size="12">8</text>
+<text x="194" y="369" font-size="12">0</text>
+<text x="214" y="384" font-size="12" fill="#384c57">2008</text>
+<circle cx="230" cy="302.72" r="4" fill="#137f79"/>
+<text x="216" y="293.72" font-size="12" fill="#182f3b">5.19</text>
+<text x="299" y="384" font-size="12" fill="#384c57">2013</text>
+<circle cx="315" cy="303.56" r="4" fill="#137f79"/>
+<text x="384" y="384" font-size="12" fill="#384c57">2014</text>
+<circle cx="400" cy="312.80" r="4" fill="#137f79"/>
+<text x="469" y="384" font-size="12" fill="#384c57">2015</text>
+<circle cx="485" cy="326.72" r="4" fill="#137f79"/>
+<text x="554" y="384" font-size="12" fill="#384c57">2016</text>
+<circle cx="570" cy="327.20" r="4" fill="#137f79"/>
+<text x="639" y="384" font-size="12" fill="#384c57">2017</text>
+<circle cx="655" cy="327.20" r="4" fill="#137f79"/>
+<text x="724" y="384" font-size="12" fill="#384c57">2018</text>
+<circle cx="740" cy="327.20" r="4" fill="#137f79"/>
+<text x="809" y="384" font-size="12" fill="#384c57">2021</text>
+<circle cx="825" cy="339.80" r="4" fill="#137f79"/>
+<text x="811" y="330.80" font-size="12" fill="#182f3b">2.10</text>
+<polyline points="230,302.72 315,303.56 400,312.80 485,326.72 570,327.20 655,327.20 740,327.20 825,339.80" fill="none" stroke="#137f79" stroke-width="3"/>
+<text x="40" y="445" font-size="19" fill="#182f3b">Arizona</text>
+<line x1="230" y1="527" x2="825" y2="527" stroke="#aab9be"/>
+<line x1="230" y1="431" x2="825" y2="431" stroke="#e2e7e8"/>
+<text x="194" y="436" font-size="12">8</text>
+<text x="194" y="531" font-size="12">0</text>
+<text x="214" y="546" font-size="12" fill="#384c57">2008</text>
+<circle cx="230" cy="462.20" r="4" fill="#137f79"/>
+<text x="216" y="453.20" font-size="12" fill="#182f3b">5.40</text>
+<text x="299" y="546" font-size="12" fill="#384c57">2013</text>
+<circle cx="315" cy="471.80" r="4" fill="#137f79"/>
+<text x="384" y="546" font-size="12" fill="#384c57">2014</text>
+<circle cx="400" cy="476.00" r="4" fill="#137f79"/>
+<text x="469" y="546" font-size="12" fill="#384c57">2015</text>
+<circle cx="485" cy="465.80" r="4" fill="#137f79"/>
+<text x="554" y="546" font-size="12" fill="#384c57">2016</text>
+<circle cx="570" cy="489.20" r="4" fill="#137f79"/>
+<text x="639" y="546" font-size="12" fill="#384c57">2017</text>
+<circle cx="655" cy="491.00" r="4" fill="#137f79"/>
+<text x="724" y="546" font-size="12" fill="#384c57">2018</text>
+<circle cx="740" cy="486.92" r="4" fill="#137f79"/>
+<text x="809" y="546" font-size="12" fill="#384c57">2021</text>
+<circle cx="825" cy="514.40" r="4" fill="#137f79"/>
+<text x="811" y="505.40" font-size="12" fill="#182f3b">1.05</text>
+<polyline points="230,462.20 315,471.80 400,476.00 485,465.80 570,489.20 655,491.00 740,486.92 825,514.40" fill="none" stroke="#137f79" stroke-width="3"/>
+<text x="40" y="607" font-size="19" fill="#182f3b">Arkansas</text>
+<line x1="230" y1="689" x2="825" y2="689" stroke="#aab9be"/>
+<line x1="230" y1="593" x2="825" y2="593" stroke="#e2e7e8"/>
+<text x="194" y="598" font-size="12">8</text>
+<text x="194" y="693" font-size="12">0</text>
+<text x="214" y="708" font-size="12" fill="#384c57">2008</text>
+<circle cx="230" cy="632.84" r="4" fill="#137f79"/>
+<text x="216" y="623.84" font-size="12" fill="#182f3b">4.68</text>
+<text x="299" y="708" font-size="12" fill="#384c57">2013</text>
+<text x="300" y="647" font-size="12" fill="#a84349">N/A</text>
+<text x="384" y="708" font-size="12" fill="#384c57">2014</text>
+<circle cx="400" cy="640.04" r="4" fill="#137f79"/>
+<text x="469" y="708" font-size="12" fill="#384c57">2015</text>
+<circle cx="485" cy="640.04" r="4" fill="#137f79"/>
+<text x="554" y="708" font-size="12" fill="#384c57">2016</text>
+<circle cx="570" cy="631.40" r="4" fill="#137f79"/>
+<text x="639" y="708" font-size="12" fill="#384c57">2017</text>
+<circle cx="655" cy="631.40" r="4" fill="#137f79"/>
+<text x="724" y="708" font-size="12" fill="#384c57">2018</text>
+<circle cx="740" cy="631.40" r="4" fill="#137f79"/>
+<text x="809" y="708" font-size="12" fill="#384c57">2021</text>
+<circle cx="825" cy="663.80" r="4" fill="#137f79"/>
+<text x="811" y="654.80" font-size="12" fill="#182f3b">2.10</text>
+<polyline points="400,640.04 485,640.04 570,631.40 655,631.40 740,631.40 825,663.80" fill="none" stroke="#137f79" stroke-width="3"/>
+<text x="40" y="769" font-size="19" fill="#182f3b">California</text>
+<line x1="230" y1="851" x2="825" y2="851" stroke="#aab9be"/>
+<line x1="230" y1="755" x2="825" y2="755" stroke="#e2e7e8"/>
+<text x="194" y="760" font-size="12">8</text>
+<text x="194" y="855" font-size="12">0</text>
+<text x="214" y="870" font-size="12" fill="#384c57">2008</text>
+<circle cx="230" cy="800.24" r="4" fill="#137f79"/>
+<text x="216" y="791.24" font-size="12" fill="#182f3b">4.23</text>
+<text x="299" y="870" font-size="12" fill="#384c57">2013</text>
+<circle cx="315" cy="826.64" r="4" fill="#137f79"/>
+<text x="384" y="870" font-size="12" fill="#384c57">2014</text>
+<circle cx="400" cy="830.24" r="4" fill="#137f79"/>
+<text x="469" y="870" font-size="12" fill="#384c57">2015</text>
+<circle cx="485" cy="830.24" r="4" fill="#137f79"/>
+<text x="554" y="870" font-size="12" fill="#384c57">2016</text>
+<circle cx="570" cy="826.76" r="4" fill="#137f79"/>
+<text x="639" y="870" font-size="12" fill="#384c57">2017</text>
+<circle cx="655" cy="826.64" r="4" fill="#137f79"/>
+<text x="724" y="870" font-size="12" fill="#384c57">2018</text>
+<circle cx="740" cy="826.64" r="4" fill="#137f79"/>
+<text x="809" y="870" font-size="12" fill="#384c57">2021</text>
+<circle cx="825" cy="846.44" r="4" fill="#137f79"/>
+<text x="811" y="837.44" font-size="12" fill="#182f3b">0.38</text>
+<polyline points="230,800.24 315,826.64 400,830.24 485,830.24 570,826.76 655,826.64 740,826.64 825,846.44" fill="none" stroke="#137f79" stroke-width="3"/>
+<text x="40" y="906" font-size="11" fill="#425562">Source: https://www.prisonpolicy.org/phones/appendices2022_1.html; gaps = missing observations; same 0–8 USD scale across panels.</text>
+</svg>
