@@ -1,0 +1,5 @@
+year,mother_origin,displayed_births_per_day,unit,value_status,source_ref
+1997,mainland_mothers,16,infants_per_day,chart_label_integer,https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/img/graphics/child-bearing.jpg
+1997,hong_kong_mothers,146,infants_per_day,chart_label_integer,https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/img/graphics/child-bearing.jpg
+2011,mainland_mothers,121,infants_per_day,chart_label_integer,https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/img/graphics/child-bearing.jpg
+2011,hong_kong_mothers,141,infants_per_day,chart_label_integer,https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/img/graphics/child-bearing.jpg
