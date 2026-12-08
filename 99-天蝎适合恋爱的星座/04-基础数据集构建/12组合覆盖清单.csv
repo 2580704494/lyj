@@ -1,0 +1,13 @@
+pair_id,sign_a,sign_b,source_id,score_value,score_max,source_url,access_date,review_status
+SC-01,天蝎座,白羊座,HORO,,,,,not_collected
+SC-02,天蝎座,金牛座,HORO,,,,,not_collected
+SC-03,天蝎座,双子座,HORO,,,,,not_collected
+SC-04,天蝎座,巨蟹座,HORO,,,,,not_collected
+SC-05,天蝎座,狮子座,HORO,,,,,not_collected
+SC-06,天蝎座,处女座,HORO,,,,,not_collected
+SC-07,天蝎座,天秤座,HORO,,,,,not_collected
+SC-08,天蝎座,天蝎座,HORO,8,10,https://www.horoscope.com/love/compatibility/scorpio-scorpio,2026-12-08,initial_checked
+SC-09,天蝎座,射手座,HORO,,,,,not_collected
+SC-10,天蝎座,摩羯座,HORO,,,,,not_collected
+SC-11,天蝎座,水瓶座,HORO,,,,,not_collected
+SC-12,天蝎座,双鱼座,HORO,9,10,https://www.horoscope.com/love/compatibility/scorpio-pisces,2026-12-08,initial_checked

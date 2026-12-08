@@ -1,0 +1,7 @@
+visual_id,claim_id,data_field,data_type,form,visual_channel,scale_rule,legend_rule,check_rule
+V01,CL02,place.longitude,quantitative,地图,水平位置,统一坐标系统及投影,位置为已核地点,与地点原始坐标核对
+V02,CL02,place.latitude,quantitative,地图,垂直位置,统一坐标系统及投影,未采坐标不定位,不得用城市中心代替景点
+V03,CL01,tag_id,nominal,城市偏好矩阵,色相与符号,按标签分类无高低排名,有依据与待核查分开,标记可回到approved地点标签
+V04,CL02,county_name,nominal,地点卡,文字与接近分组,从属关系逐项核验,显示所属县区,避免市区与市域混用
+V05,CL03,duration_minutes,quantitative,路线注释,数值文字,采集后显示原单位分钟,注明方式和查询时间,当前无数据不绘制
+V06,CL01,source_id,nominal,来源区,文本编号,一项来源一个ID,链接可回查,不得用装饰替代出处

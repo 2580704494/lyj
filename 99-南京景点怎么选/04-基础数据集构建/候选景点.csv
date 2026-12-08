@@ -1,0 +1,6 @@
+site_id,site_name,site_type,district,parent_site_id,selection_status,source_id,experience_status,visit_time_status,cost_status,booking_status,location_status
+N-P01,钟山风景名胜区-中山陵园风景区,景区,玄武区,,candidate,N-S01,not_verified,not_verified,not_verified,not_verified,not_verified
+N-P02,夫子庙—秦淮风光带景区,景区,秦淮区,,candidate,N-S01,not_verified,not_verified,not_verified,not_verified,not_verified
+N-P03,南京中国近代史遗址博物馆（总统府景区）,景区,玄武区,,candidate,N-S01,not_verified,not_verified,not_verified,not_verified,not_verified
+N-P04,玄武湖景区,景区,玄武区,,candidate,N-S01,not_verified,not_verified,not_verified,not_verified,not_verified
+N-P05,南京博物院,博物馆,玄武区,,candidate,N-S02,not_verified,not_verified,not_verified,not_verified,not_verified

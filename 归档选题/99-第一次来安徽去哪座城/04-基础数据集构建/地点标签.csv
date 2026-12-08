@@ -1,0 +1,6 @@
+place_id,tag_id,evidence_source_id,coding_method,review_status
+P01,T01,S01,manual_interpretation,seed
+P02,T02,S02,manual_interpretation,seed
+P03,T03,S03,manual_interpretation,seed
+P04,T04,S01,manual_interpretation,seed
+P05,T05,S05,manual_interpretation,seed

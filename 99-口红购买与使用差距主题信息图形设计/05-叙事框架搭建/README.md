@@ -1,6 +1,6 @@
 # 05 叙事框架搭建
 
-主问题：买下的口红，多少真正用到了？
+主问题：样本中买下的唇部彩妆，最近 30 天有多少至少使用过一次？
 
 1. respondent_id + owned_count：呈现各人拥有量的分布。
 2. respondent_id + owned_count + used_30d_count：计算每人差值 owned_count - used_30d_count；比较拥有与近期使用，而非直接称为浪费。

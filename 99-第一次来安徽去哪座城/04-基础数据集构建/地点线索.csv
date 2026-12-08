@@ -1,6 +1,0 @@
-place_id,place_name,city_id,county_name,county_status,longitude,latitude,coordinate_status,source_id,record_status
-P01,宏村,C01,黟县,source_reported,,,not_collected,S01,seed
-P02,三河古镇,C02,,not_collected,,,not_collected,S02,seed
-P03,芜湖方特旅游区,C03,,not_collected,,,not_collected,S03,seed
-P04,天堂寨旅游景区,C05,,not_collected,,,not_collected,S01,seed
-P05,花戏楼,C06,,not_collected,,,not_collected,S05,seed

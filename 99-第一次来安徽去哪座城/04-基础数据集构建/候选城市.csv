@@ -1,7 +1,0 @@
-city_id,city_name,selection_status,longitude,latitude,coordinate_status,reference_source_id
-C01,黄山市,candidate,,,not_collected,S01
-C02,合肥市,candidate,,,not_collected,S02
-C03,芜湖市,candidate,,,not_collected,S03
-C04,宣城市,candidate,,,not_collected,S04
-C05,六安市,candidate,,,not_collected,S01
-C06,亳州市,candidate,,,not_collected,S05

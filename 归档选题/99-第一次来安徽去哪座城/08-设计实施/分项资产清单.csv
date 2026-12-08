@@ -1,0 +1,6 @@
+asset_id,visual_id,planned_filename,asset_type,data_bound,status,rights_status
+A01,V01,anhui_places_map.svg,地图,true,planned,底图待核许可
+A02,V03,city_interest_matrix.svg,矩阵,true,planned,自制
+A03,V04,place_cards.svg,卡片组件,true,planned,照片待授权
+A04,V03,interest_icons.svg,类别图标,false,planned,自制
+A05,V06,source_notes.svg,来源说明,true,planned,引用范围待核

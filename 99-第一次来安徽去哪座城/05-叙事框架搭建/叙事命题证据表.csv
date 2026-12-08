@@ -1,5 +1,0 @@
-claim_id,question_id,claim_text,evidence_id,scope,status,uncertainty
-CL01,Q01,不同体验可关联到有来源的具体地点,place_tag_join,已收录的代表地点,proposed,标签待复核且样本未完整
-CL02,Q02,宏村的资料归属为黄山市黟县,P01,S01所载地点归属,source_reported,坐标及当前开放信息未核
-CL03,Q03,两天情境须依据地点位置和出行方式核验,trip_dataset_pending,未来选定路线,pending,尚无交通数据或完整行程
-CL04,Q04,读者能够从兴趣找到一城一地并理解所属关系,user_test_pending,未来原型测试样本,pending,尚未访谈测试
