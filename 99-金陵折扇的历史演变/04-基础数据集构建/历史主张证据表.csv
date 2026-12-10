@@ -1,0 +1,12 @@
+claim_id,period_label,year_value,date_precision,subject,claim_text,evidence_kind,source_id,verification_status,visual_boundary
+F-C01,明代,,era,南京制扇业,南京折扇在明代已有名声,historical_summary,F-S01,summary_checked,只作历史起点不画典型实物
+F-C02,明代成化年间,,reign_period,扇骨工艺,李昭以竹制扇骨见称,historical_summary,F-S01,summary_checked,待核原书及实物
+F-C03,明代万历年间,,reign_period,制扇匠人,马文原以制扇为生,historical_summary,F-S01,summary_checked,不推断行业规模
+F-C04,清代康熙年间,,reign_period,地方名扇,仰氏扇在当时制扇业中有名,historical_summary,F-S01,summary_checked,未取得对应实物
+F-C05,晚清,,period,石埠桥制扇,石埠桥扇工使用竹木等多种扇骨材料与加工方法,historical_summary,F-S01,summary_checked,多种样式并存不画成先后替代
+F-C06,清晚期,,period,商号与宫廷使用,故宫研究记有带金陵商号标记的馆藏折扇,museum_research,F-S04,artifact_id_pending,需核具体藏品号和图片权利
+F-C07,近现代,1957,year,十月制扇厂,研究论文称十月制扇厂于1957年建立,secondary_academic_article,F-S05,archive_needed,待厂志或原始档案复核
+F-C08,近现代,1975,year,金陵制扇厂,研究论文称十月制扇厂于1975年更名,secondary_academic_article,F-S05,archive_needed,待厂志或原始档案复核
+F-C09,近现代,2002,year,金陵制扇厂,研究论文称工厂于2002年关张,secondary_academic_article,F-S05,archive_needed,不等于技艺完全消失
+F-C10,当代,2009,year,非遗名录,江苏省公告列金陵折扇制作技艺为省级制扇技艺扩展项目,administrative_notice,F-S02,official_record_checked,写明是扩展项目
+F-C11,当代,2024,year,影像志,南京市政府报道金陵折扇影像志项目开机,government_report,F-S03,report_checked,只证明该项目开机
