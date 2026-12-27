@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1015" height="955" viewBox="400 350 1015 955"><title>DATA-JX-01_下篇金色编年主轴</title><desc>从已确认的清晰引线版源SVG抽出的15个精选节点、年份圆环、真实文本和折返箭头；排版间距非时间比例。</desc><defs>
+<style>text{font-family:"Noto Serif SC","SimSun","宋体",serif} text[font-family="sans-serif"]{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}</style>
+<linearGradient id="gold" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#987938" /><stop offset=".24" stop-color="#C1A051" /><stop offset=".35" stop-color="#DECB8C" /><stop offset=".56" stop-color="#B89542" /><stop offset=".74" stop-color="#DDC27B" /><stop offset="1" stop-color="#AD9149" /></linearGradient>
+<linearGradient id="lav" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#71547F" /><stop offset="1" stop-color="#AC96B1" /></linearGradient>
+<radialGradient id="node" cx=".37" cy=".32"><stop stop-color="#FFFCF2" /><stop offset=".55" stop-color="#F8F3E5" /><stop offset=".85" stop-color="#E5D8BD" /><stop offset="1" stop-color="#B8A98F" /></radialGradient>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path d="M0 0V5" stroke="#77644A" stroke-width=".7" opacity=".56" /></pattern>
+<pattern id="cross" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6M6 0L0 6" stroke="#745F44" stroke-width=".45" opacity=".52" /></pattern>
+<pattern id="waves" width="42" height="15" patternUnits="userSpaceOnUse"><path d="M0 7Q10 1 21 7T42 7" fill="none" stroke="#769A92" stroke-width=".5" opacity=".3" /></pattern>
+</defs>
+<rect x="400" y="350" width="1015" height="955" fill="#F0F0DF" /><path d="M1341 400H500Q430 400 430 492Q430 584 500 584H1300Q1390 584 1390 676Q1390 768 1300 768H500Q430 768 430 860Q430 952 500 952H1300Q1390 952 1390 1044Q1390 1136 1300 1136H495" fill="none" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="1340,391 1383,400 1340,409" fill="url(#gold)" stroke="none" stroke-width="1" stroke-linejoin="round" />
+<polygon points="495,1127 453,1136 495,1145" fill="url(#gold)" stroke="none" stroke-width="1" stroke-linejoin="round" />
+<path d="M758 395L752 400L758 405" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1079 395L1073 400L1079 405" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M748 579L754 584L748 589" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1069 579L1075 584L1069 589" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M758 763L752 768L758 773" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1079 763L1073 768L1079 773" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M748 947L754 952L748 957" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1069 947L1075 952L1069 957" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M758 1131L752 1136L758 1141" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1079 1131L1073 1136L1079 1141" fill="none" stroke="#FFF7DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1234" cy="400" r="37" fill="url(#node)" stroke="#A14D36" stroke-width="1.5" />
+<circle cx="1234" cy="400" r="33.5" fill="none" stroke="#A14D36" stroke-width="0.9" />
+<circle cx="1234" cy="400" r="30.5" fill="none" stroke="#A14D36" stroke-width="1.8" />
+<circle cx="1234" cy="400" r="27" fill="none" stroke="#A14D36" stroke-width="0.6" />
+<path d="M1210 391A26 26 0 0 1 1245 377" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="1234" y="408" fill="#A14D36" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1919</text>
+<text x="1234" y="465" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">五四运动</text>
+<text x="1234" y="496.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">5月4日，北京青年学生</text>
+<text x="1234" y="518.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">发起爱国运动，社会各界</text>
+<text x="1234" y="540.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">广泛响应，革命进入新阶段。</text>
+<circle cx="913" cy="400" r="37" fill="url(#node)" stroke="#A14D36" stroke-width="1.5" />
+<circle cx="913" cy="400" r="33.5" fill="none" stroke="#A14D36" stroke-width="0.9" />
+<circle cx="913" cy="400" r="30.5" fill="none" stroke="#A14D36" stroke-width="1.8" />
+<circle cx="913" cy="400" r="27" fill="none" stroke="#A14D36" stroke-width="0.6" />
+<path d="M889 391A26 26 0 0 1 924 377" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="913" y="408" fill="#A14D36" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1921</text>
+<text x="913" y="465" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">中国共产党成立</text>
+<text x="913" y="496.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">7月，中共一大在上海召开，</text>
+<text x="913" y="518.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">后移至嘉兴继续举行，</text>
+<text x="913" y="540.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">中国共产党由此诞生。</text>
+<circle cx="592" cy="400" r="37" fill="url(#node)" stroke="#A14D36" stroke-width="1.5" />
+<circle cx="592" cy="400" r="33.5" fill="none" stroke="#A14D36" stroke-width="0.9" />
+<circle cx="592" cy="400" r="30.5" fill="none" stroke="#A14D36" stroke-width="1.8" />
+<circle cx="592" cy="400" r="27" fill="none" stroke="#A14D36" stroke-width="0.6" />
+<path d="M568 391A26 26 0 0 1 603 377" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="592" y="408" fill="#A14D36" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1924</text>
+<text x="592" y="465" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">国共第一次合作</text>
+<text x="592" y="496.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">1月，国民党一大召开，</text>
+<text x="592" y="518.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">国共合作正式形成，</text>
+<text x="592" y="540.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">推动国民革命蓬勃发展。</text>
+<circle cx="592" cy="584" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="592" cy="584" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="592" cy="584" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="592" cy="584" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M568 575A26 26 0 0 1 603 561" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="592" y="592" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1927</text>
+<text x="592" y="649" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">大革命受挫</text>
+<text x="592" y="680.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">国共合作破裂，大革命</text>
+<text x="592" y="702.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">遭遇严重挫折，开启</text>
+<text x="592" y="724.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">革命道路的新探索。</text>
+<circle cx="913" cy="584" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="913" cy="584" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="913" cy="584" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="913" cy="584" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M889 575A26 26 0 0 1 924 561" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="913" y="592" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1927</text>
+<text x="913" y="649" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">井冈山根据地</text>
+<text x="913" y="680.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">中国共产党创建井冈山</text>
+<text x="913" y="702.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">革命根据地，探索农村</text>
+<text x="913" y="724.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">革命与人民武装力量。</text>
+<circle cx="1234" cy="584" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="1234" cy="584" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="1234" cy="584" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="1234" cy="584" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M1210 575A26 26 0 0 1 1245 561" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="1234" y="592" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1931</text>
+<text x="1234" y="649" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">瑞金政权建立</text>
+<text x="1234" y="680.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">11月，中华苏维埃共和国</text>
+<text x="1234" y="702.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">临时中央政府在瑞金成立，</text>
+<text x="1234" y="724.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">推进革命根据地建设。</text>
+<circle cx="1234" cy="768" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="1234" cy="768" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="1234" cy="768" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="1234" cy="768" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M1210 759A26 26 0 0 1 1245 745" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="1234" y="776" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1934</text>
+<text x="1234" y="833" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">红军长征开始</text>
+<text x="1234" y="864.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">红军踏上长征征程，</text>
+<text x="1234" y="886.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">经历艰苦卓绝的斗争，</text>
+<text x="1234" y="908.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">为革命发展开辟新局面。</text>
+<circle cx="913" cy="768" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="913" cy="768" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="913" cy="768" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="913" cy="768" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M889 759A26 26 0 0 1 924 745" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="913" y="776" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1935</text>
+<text x="913" y="833" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">遵义会议</text>
+<text x="913" y="864.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">1月，中共中央召开会议，</text>
+<text x="913" y="886.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">纠正此前错误，推动独立</text>
+<text x="913" y="908.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">自主解决中国革命问题。</text>
+<circle cx="592" cy="768" r="37" fill="url(#node)" stroke="#775786" stroke-width="1.5" />
+<circle cx="592" cy="768" r="33.5" fill="none" stroke="#775786" stroke-width="0.9" />
+<circle cx="592" cy="768" r="30.5" fill="none" stroke="#775786" stroke-width="1.8" />
+<circle cx="592" cy="768" r="27" fill="none" stroke="#775786" stroke-width="0.6" />
+<path d="M568 759A26 26 0 0 1 603 745" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="592" y="776" fill="#775786" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1936</text>
+<text x="592" y="833" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">西安事变和平解决</text>
+<text x="592" y="864.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">事件和平解决促进停止</text>
+<text x="592" y="886.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">内战、一致抗日，为建立</text>
+<text x="592" y="908.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">抗日民族统一战线创造条件。</text>
+<circle cx="592" cy="952" r="37" fill="url(#node)" stroke="#347F74" stroke-width="1.5" />
+<circle cx="592" cy="952" r="33.5" fill="none" stroke="#347F74" stroke-width="0.9" />
+<circle cx="592" cy="952" r="30.5" fill="none" stroke="#347F74" stroke-width="1.8" />
+<circle cx="592" cy="952" r="27" fill="none" stroke="#347F74" stroke-width="0.6" />
+<path d="M568 943A26 26 0 0 1 603 929" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="592" y="960" fill="#347F74" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1937</text>
+<text x="592" y="1017" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">全民族抗战</text>
+<text x="592" y="1048.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">中国人民团结抗敌，</text>
+<text x="592" y="1070.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">抗日民族统一战线形成，</text>
+<text x="592" y="1092.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">抗战进入全面阶段。</text>
+<circle cx="913" cy="952" r="37" fill="url(#node)" stroke="#347F74" stroke-width="1.5" />
+<circle cx="913" cy="952" r="33.5" fill="none" stroke="#347F74" stroke-width="0.9" />
+<circle cx="913" cy="952" r="30.5" fill="none" stroke="#347F74" stroke-width="1.8" />
+<circle cx="913" cy="952" r="27" fill="none" stroke="#347F74" stroke-width="0.6" />
+<path d="M889 943A26 26 0 0 1 924 929" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="913" y="960" fill="#347F74" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1945</text>
+<text x="913" y="1017" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">抗日战争胜利</text>
+<text x="913" y="1048.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">中国人民取得抗日战争</text>
+<text x="913" y="1070.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">的伟大胜利，为世界反</text>
+<text x="913" y="1092.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">法西斯战争作出重要贡献。</text>
+<circle cx="1234" cy="952" r="37" fill="url(#node)" stroke="#B85355" stroke-width="1.5" />
+<circle cx="1234" cy="952" r="33.5" fill="none" stroke="#B85355" stroke-width="0.9" />
+<circle cx="1234" cy="952" r="30.5" fill="none" stroke="#B85355" stroke-width="1.8" />
+<circle cx="1234" cy="952" r="27" fill="none" stroke="#B85355" stroke-width="0.6" />
+<path d="M1210 943A26 26 0 0 1 1245 929" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="1234" y="960" fill="#B85355" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1945</text>
+<text x="1234" y="1017" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">重庆谈判</text>
+<text x="1234" y="1048.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">国共双方就和平建国</text>
+<text x="1234" y="1070.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">展开谈判，达成双十协定，</text>
+<text x="1234" y="1092.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">人民期盼和平与民主。</text>
+<circle cx="1234" cy="1136" r="37" fill="url(#node)" stroke="#B85355" stroke-width="1.5" />
+<circle cx="1234" cy="1136" r="33.5" fill="none" stroke="#B85355" stroke-width="0.9" />
+<circle cx="1234" cy="1136" r="30.5" fill="none" stroke="#B85355" stroke-width="1.8" />
+<circle cx="1234" cy="1136" r="27" fill="none" stroke="#B85355" stroke-width="0.6" />
+<path d="M1210 1127A26 26 0 0 1 1245 1113" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="1234" y="1144" fill="#B85355" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1948</text>
+<text x="1234" y="1201" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">战略决战</text>
+<text x="1234" y="1232.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">1948—1949年，人民解放</text>
+<text x="1234" y="1254.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">战争进入决定性阶段，</text>
+<text x="1234" y="1276.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">三大战役改变政治格局。</text>
+<circle cx="913" cy="1136" r="37" fill="url(#node)" stroke="#B85355" stroke-width="1.5" />
+<circle cx="913" cy="1136" r="33.5" fill="none" stroke="#B85355" stroke-width="0.9" />
+<circle cx="913" cy="1136" r="30.5" fill="none" stroke="#B85355" stroke-width="1.8" />
+<circle cx="913" cy="1136" r="27" fill="none" stroke="#B85355" stroke-width="0.6" />
+<path d="M889 1127A26 26 0 0 1 924 1113" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="913" y="1144" fill="#B85355" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1949</text>
+<text x="913" y="1201" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">南京解放</text>
+<text x="913" y="1232.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">人民解放战争取得重大</text>
+<text x="913" y="1254.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">胜利，国民党在大陆的</text>
+<text x="913" y="1276.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">统治走向终结。</text>
+<circle cx="592" cy="1136" r="37" fill="url(#node)" stroke="#556E8B" stroke-width="1.5" />
+<circle cx="592" cy="1136" r="33.5" fill="none" stroke="#556E8B" stroke-width="0.9" />
+<circle cx="592" cy="1136" r="30.5" fill="none" stroke="#556E8B" stroke-width="1.8" />
+<circle cx="592" cy="1136" r="27" fill="none" stroke="#556E8B" stroke-width="0.6" />
+<path d="M568 1127A26 26 0 0 1 603 1113" fill="none" stroke="#FFFDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".8" />
+<text x="592" y="1144" fill="#556E8B" font-family="sans-serif" font-size="26" font-weight="700" text-anchor="middle">1949</text>
+<text x="592" y="1201" fill="#362D20" font-family="serif" font-size="27" font-weight="750" text-anchor="middle">新中国成立</text>
+<text x="592" y="1232.0" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">10月1日，中华人民共和国</text>
+<text x="592" y="1254.4" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">成立，中国历史由此翻开</text>
+<text x="592" y="1276.8" fill="#362D20" font-family="serif" font-size="19.8" font-weight="400" text-anchor="middle">崭新的一页。</text>
+</svg>
